@@ -1,8 +1,15 @@
 <resources>
     <string name="app_name">Android_25-2</string>
-    <string name="editText_hint">add</string>
-    <string name="dialog_title">Delet</string>
-    <string name="dialog_message">Sure?</string>
-    <string name="dialog_positive_message">Yes</string>
-    <string name="dialog_negative_message">No</string>
+    <string name="message_button_count">"COUNT"</string>
+    <string name="message_button_toast">"TOAST"</string>
+    <string name="message_button_random">"RANDOM"</string>
+    <string name="toast_message">"Boink"</string>
+
+    <string name="message_permission_yes">"Notification permission has been granted"</string>
+    <string name="message_permission_no">"Notification permission denied"</string>
+    <string name="channel_id">"id"</string>
+    <string name="channel_name">"name"</string>
+    <string name="content_title">"Random number"</string>
+    <string name="content_text">"your number has arrived"</string>
+    <string name="builder_action_close">"close"</string>
 </resources>
