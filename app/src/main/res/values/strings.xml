@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Android_25-2</string>
+    <string name="music_title">제목</string>
+    <string name="music_artist">가수</string>
 </resources>
