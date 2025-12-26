@@ -1,21 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:background="#FFA500"
-    android:id="@+id/root_view"
-    android:padding="16dp">
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <TextView
-        android:id="@+id/text_name"
+    <data>
+        <variable
+            name="word"
+            type="com.example.android_25_2.WordEntity" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="18sp"
-        android:textColor="@color/white"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent" />
+        android:layout_margin="8dp"
+        android:background="@color/gray">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@+id/textView_word"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@{word.word}"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginVertical="15dp"
+        android:layout_marginHorizontal="15dp"/>
+
+    <TextView
+        android:id="@+id/textView_meaning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@{word.meaning}"
+        android:textSize="17sp"
+        app:layout_constraintTop_toBottomOf="@id/textView_word"
+        app:layout_constraintStart_toStartOf="@id/textView_word"
+        app:layout_constraintEnd_toStartOf="@id/button_edit"
+        android:layout_marginVertical="15dp"
+        android:layout_marginHorizontal="15dp"/>
+
+    <Button
+        android:id="@+id/button_edit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/textView_word"
+        app:layout_constraintEnd_toStartOf="@+id/button_delete"
+        android:layout_marginEnd="10dp"
+        android:text="@string/button_edit"/>
+
+    <Button
+        android:id="@+id/button_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/textView_word"
+        app:layout_constraintEnd_toEndOf="@+id/textView_meaning"
+        android:text="@string/button_delete" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

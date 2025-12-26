@@ -1,8 +1,10 @@
 <resources>
     <string name="app_name">Android_25-2</string>
-    <string name="editText_hint">add</string>
-    <string name="dialog_title">Delet</string>
-    <string name="dialog_message">Sure?</string>
-    <string name="dialog_positive_message">Yes</string>
-    <string name="dialog_negative_message">No</string>
+    <string name="button_edit">edit</string>
+    <string name="button_delete">delete</string>
+    <string name="text_add">add word</string>
+    <string name="hint_word">word</string>
+    <string name="hint_meaning">meaning</string>
+    <string name="button_save">save</string>
+    <string name="empty_message">Please enter both the word and its meaning</string>
 </resources>
