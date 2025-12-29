@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">Android_25-2</string>
+    <string name="button_edit">edit</string>
+    <string name="button_delete">delete</string>
+    <string name="text_add">add word</string>
+    <string name="hint_word">word</string>
+    <string name="hint_meaning">meaning</string>
+    <string name="button_save">save</string>
+    <string name="empty_message">Please enter both the word and its meaning</string>
+    <string name="select_image">select image</string>
+    <string name="WORD_ID">WORD_ID</string>
+    <string name="WORD">WORD</string>
+    <string name="MEANING">MEANING</string>
+    <string name="IMAGE_PATH">IMAGE PATH</string>
 </resources>
