@@ -1,9 +1,11 @@
-package com.example.android_25_2
+package presentation
 
 import android.view.ViewGroup
 import android.view.LayoutInflater
 import androidx.recyclerview.widget.RecyclerView
+import coil.load
 import com.example.android_25_2.databinding.ItemBinding
+import data.WordEntity
 
 class WordAdapter: RecyclerView.Adapter<WordAdapter.WordViewHolder>(){
 
@@ -23,7 +25,7 @@ class WordAdapter: RecyclerView.Adapter<WordAdapter.WordViewHolder>(){
     inner class WordViewHolder(val binding: ItemBinding) :
         RecyclerView.ViewHolder(binding.root)
 
-    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): WordAdapter.WordViewHolder {
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): WordViewHolder {
         val binding = ItemBinding.inflate(
             LayoutInflater.from(parent.context),
             parent,
@@ -32,10 +34,14 @@ class WordAdapter: RecyclerView.Adapter<WordAdapter.WordViewHolder>(){
         return WordViewHolder(binding)
     }
 
-    override fun onBindViewHolder(holder: WordAdapter.WordViewHolder, position: Int) {
+    override fun onBindViewHolder(holder: WordViewHolder, position: Int) {
         val word = words[position]
         holder.binding.word = word
         holder.binding.executePendingBindings()
+
+        word.imagePath?.let { path ->
+            holder.binding.imageView.load(path)
+        }
 
         holder.binding.root.setOnClickListener {
             listener?.onWordItemClick(holder.adapterPosition, word)

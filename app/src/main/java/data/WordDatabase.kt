@@ -1,4 +1,4 @@
-package com.example.android_25_2
+package data
 
 import android.content.Context
 import androidx.room.Database
