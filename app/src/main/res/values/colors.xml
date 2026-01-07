@@ -9,4 +9,5 @@
     <color name="white">#FFFFFFFF</color>
     <color name="yellow">#FACC00</color>
     <color name="Orange">#F99E14</color>
+    <color name="gray">#F5F5F5</color>
 </resources>
